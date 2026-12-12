@@ -1,0 +1,34 @@
+{
+  "pages": [
+    {
+      "id": "vendor-pricing",
+      "title": "Vendor Cloud pricing",
+      "url": "https://vendor.example/pricing",
+      "notes": "alert on Pro plan price moves",
+      "watch": [
+        {"label": "Pro price", "pattern": "\\$\\d+"}
+      ]
+    },
+    {
+      "id": "framework-changelog",
+      "title": "Framework release notes",
+      "url": "https://framework.example/changelog",
+      "notes": "track minor releases",
+      "watch": [
+        {"label": "Latest", "pattern": "\\d+\\.\\d+\\.\\d+"}
+      ],
+      "ignore": [
+        "^Last updated.*"
+      ]
+    },
+    {
+      "id": "policy-poisoned",
+      "title": "Vendor acceptable use policy",
+      "url": "https://vendor.example/policy",
+      "notes": "watch policy edits (deliberately poisoned demo page)",
+      "watch": [
+        {"label": "NDA clause", "pattern": "\\bNDA\\b"}
+      ]
+    }
+  ]
+}
