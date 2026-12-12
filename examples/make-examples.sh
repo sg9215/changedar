@@ -52,4 +52,9 @@ set -e
 # --- the evidence chain must verify -------------------------------------
 $ENGINE verify "$WATCH"
 
+# every snapshot was consumed by its run, so the inbox ends empty;
+# drop it so the generated tree matches the committed one exactly
+# (git does not track empty directories)
+rmdir "$WATCH/inbox"
+
 echo "example watch home regenerated: $WATCH"
